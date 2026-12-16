@@ -5,7 +5,7 @@ namespace Speechmatics
 {
     /// <summary>
     /// An ASR job output item. The primary item types are `word` and `punctuation`. Other item types may be present, for example to provide semantic information of different forms.<br/>
-    /// Example: [{"channel":"channel_1","start_time":0.55,"end_time":1.2,"type":"word","volume":0.5,"alternatives":[{"confidence":0.95,"content":"Hello","language":"en","speaker":"S1","display":{"direction":"ltr"}}]}]
+    /// Example: [{"channel":"channel_1","start_time":0.55,"end_time":1.2,"type":"word","volume":0.5123,"alternatives":[{"confidence":0.95,"content":"Hello","language":"en","speaker":"S1","display":{"direction":"ltr"}}]}]
     /// </summary>
     public sealed partial class RecognitionResult
     {
